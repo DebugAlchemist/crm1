@@ -1,0 +1,26 @@
+/* Kanban Board Drag & Drop */
+.deal-card {
+    touch-action: none;
+    /* Helps with touch devices if implemented later */
+    user-select: none;
+}
+
+.deal-card.dragging {
+    opacity: 0.5;
+    transform: scale(0.95);
+    border: 1px dashed var(--primary);
+}
+
+.kanban-column {
+    transition: background-color var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.kanban-column.drag-over {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+    box-shadow: inset 0 0 0 2px var(--primary);
+}
+
+/* Ensure column content has minimum height for dropping into empty columns */
+.column-content {
+    min-height: 150px;
+}

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Antigravity CRM</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/kanban.css">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <i data-lucide="box" class="brand-icon"></i>
+                <span>Antigravity CRM</span>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="#/" class="nav-item active" data-path="/">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#/contracts" class="nav-item" data-path="/contracts">
+                    <i data-lucide="file-text"></i>
+                    <span>Contracts</span>
+                </a>
+                <a href="#/deals" class="nav-item" data-path="/deals">
+                    <i data-lucide="kanban"></i>
+                    <span>Deals</span>
+                </a>
+                <a href="#/tasks" class="nav-item" data-path="/tasks">
+                    <i data-lucide="check-square"></i>
+                    <span>Tasks</span>
+                </a>
+            </nav>
+
+            <div class="user-profile">
+                <div class="avatar">AG</div>
+                <div class="user-info">
+                    <span class="name">Admin User</span>
+                    <span class="role">Workspace Owner</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h1 id="page-title">Dashboard</h1>
+                <div class="actions">
+                    <button class="btn btn-icon">
+                        <i data-lucide="search"></i>
+                    </button>
+                    <button class="btn btn-icon">
+                        <i data-lucide="bell"></i>
+                    </button>
+                    <button class="btn btn-icon">
+                        <i data-lucide="settings"></i>
+                    </button>
+                </div>
+            </header>
+
+            <div id="router-outlet" class="content-area">
+                <!-- Dynamic Content Loaded Here -->
+                <div class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Loading module...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+{
+    "name": "antigravity-crm-fullstack",
+    "version": "1.0.0",
+    "scripts": {
+        "postinstall": "npm install --prefix client && npm install --prefix server",
+        "dev": "concurrently \"npm run server\" \"npm run client\"",
+        "build": "npm install --prefix client && npm run build --prefix client && npm install --prefix server",
+        "start": "node server/index.js",
+        "client": "npm run dev --prefix client",
+        "server": "npm run dev --prefix server",
+        "prisma:studio": "npx prisma studio --schema server/prisma/schema.prisma"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
